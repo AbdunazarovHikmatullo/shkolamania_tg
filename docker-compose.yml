@@ -1,0 +1,8 @@
+services:
+  bot:
+    build: .
+    volumes:
+      - ./data:/app/data
+    environment:
+      - API_TOKEN=8508248737:AAHBhVZvbpCBDBqRPQZr8zC3od9_bNUmPg0
+    restart: always
